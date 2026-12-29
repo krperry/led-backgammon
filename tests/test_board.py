@@ -3,6 +3,7 @@ import itertools
 import random
 
 import pytest
+import helpers  # noqa: F401, so that the game is found
 
 from board import (BAR, OFF, START, all_first_steps, can_move, chance,
                    is_race, move, pips, plays, side_of, worth)
