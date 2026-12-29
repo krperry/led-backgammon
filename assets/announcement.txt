@@ -1,0 +1,4 @@
+Welcome to LED Backgammon! Roll the dice, run for home, and never leave a man
+alone. The computer is waiting, and it may double at any time.
+
+Roll the dice!
