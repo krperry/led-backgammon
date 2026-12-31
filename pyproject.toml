@@ -1,6 +1,6 @@
 [project]
 name = "led-backgammon"
-version = "1.1.0"
+version = "1.2.0"
 description = "Backgammon like an old handheld, with matches, a doubling cube and practice, for blind and sighted players"
 license = "MIT"
 requires-python = ">=3.10"
