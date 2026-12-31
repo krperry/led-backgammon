@@ -216,6 +216,13 @@ def test_can_he_move_has_right_answers():
     assert game.good == 10 and 0 < sum(answers) < 10
 
 
+def test_can_he_move_goes_on_when_no_man_is_on_the_board():
+    game = CanMove(10, 135)              # it found such a position
+    while game.state != OVER:
+        assert game.position[ME][game.start]
+        game.reply(True)
+
+
 # ---- with sounds and keys ------------------------------------------------
 @pytest.fixture
 def app(tmp_path):
